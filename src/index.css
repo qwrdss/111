@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.preview{
+  margin:20px 0;
+  height:300px;
+  border-radius:16px;
+  border:1px solid var(--stroke);
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  background: rgba(0,0,0,.4);
+}
